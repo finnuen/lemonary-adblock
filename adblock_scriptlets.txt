@@ -1,0 +1,24 @@
+set-constant	admrlWpJsonPemptyObj	foxnews.com	
+nowebrtc		srt.am	
+nowebrtc		1fichier.com	
+nowebrtc		cpmlink.net	
+nowebrtc		peliculasmx.net	
+nowebrtc		coinfaucet.io,freecardano.com,freenem.com	
+nowebrtc		gtaall.com	
+nowebrtc		uii.io	
+nowebrtc		mimaletamusical.blogspot.com	
+nowebrtc		xrivonet.info	
+nowebrtc		onhockey.tv,web.livecricket.is	
+nowebrtc		startseite.to	
+nowebrtc		kinoger.to	
+nowebrtc		blizzboygames.net	
+nowebrtc		software-on.com	
+nowebrtc		modsbase.com	
+nowebrtc		zimabdko.com	
+nowebrtc		aii.sh	
+nowebrtc		buffstreamz.com	
+set-constant	Object.prototype.adReinsertion.homad.enabledfalse	n-tv.de,rtl.de	
+nowebrtc		ex-foary.com	
+set-constant	UOLPD{}	biologianet.com	
+set-constant	UOLPD.dataLayer{}	biologianet.com	
+set-constant	__configuredDFPTags{}	biologianet.com	

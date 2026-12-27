@@ -1,0 +1,66 @@
+(https?:\/\/)\w{30,}\.me\/\w{30,}\.			script		3
+^https?:\/\/[a-z]{10,}\.(cfd|click|cyou|online|pro|qpon|rest|shop|site|space|store|top|website|xyz)\/\d{6,}\/\d{6,}\/[a-z]$			media		3
+(https?:\/\/)104\.154\..{100,}					
+(https?:\/\/)104\.197\..{100,}					
+(https?:\/\/)104\.198\..{100,}					
+(https?:\/\/)130\.211\..{100,}					
+(https?:\/\/)142\.91\.159\..{100,}					
+(https?:\/\/)213\.32\.115\..{100,}					
+(https?:\/\/)216\.21\..{100,}					
+(https?:\/\/)217\.182\.11\..{100,}					
+(https?:\/\/)51\.195\.31\..{100,}					
+^https?:\/\/s3\.*\.amazonaws\.com\/[a-f0-9]{45,}\/[a-f,0-9]{8,10}$		amazon.com	script,xmlhttprequest		3
+^https?:\/\/.*\.(club|bid|biz|xyz|site|pro|info|online|icu|monster|buzz|website|biz|re|casa|top|one|space|network|live|systems|ml|world|life|co)\/.*	1cloudfile.com,adblockstreamtape.art,adblockstreamtape.site,bowfile.com,clipconverter.cc,desiupload.co,dood.la,dood.pm,dood.so,dood.to,dood.watch,dood.ws,dopebox.to,downloadpirate.com,drivebuzz.icu,embedstream.me,eplayvid.net,fmovies.ps,gospeljingle.com,kissanimes.net,movies2watch.tv,myflixer.today,myflixertv.to,powvideo.net,scloud.online,skidrowcodex.net,streamtape.com,theproxy.ws,vidembed.cc,vidembed.io,vidlii.com,vidoo.org,vipbox.lc			image,media,subdocument	3
+\/[0-9a-f]{32}\/invoke\.js			script		3
+^https?:\/\/www\.[0-9a-z]{8,}\.com\/[0-9a-z]{1,4}\.js$	dood.la,dood.pm,dood.sh,dood.so,dood.to,dood.watch,dood.ws		script		3
+\.gsmarena\.com\/[0-9]+\.[a-z]+\?s?Search=	gsmarena.com		xmlhttprequest		
+^https?:\/\/.*\.(club|news|live|online|store|tech|guru|cloud|bid|xyz|site|pro|info|online|icu|monster|buzz|fun|website|photos|re|casa|top|today|space|network|live|work|systems|ml|world|life)\/.*	1vag.com,4tube.com,asianpornmovies.com,getsex.xxx,glam0ur.com,hclips.com,hdzog.com,homemadevids.org,hotmovs.com,justthegays.com,milfzr.com,porn555.com,pornforrelax.com,pornj.com,pornl.com,puporn.com,see.xxx,shemalez.com,sss.xxx,thegay.com,thegay.porn,tits-guru.com,tubepornclassic.com,tuberel.com,txxx.com,txxx.tube,upornia.com,vjav.com,voyeurhit.com,xozilla.com			media	
+^https?:\/\/.*\/.*sw[0-9._].*	1vag.com,4tube.com,analdin.com,biguz.net,bogrodius.com,chikiporn.com,fantasti.cc,fuqer.com,fux.com,hclips.com,heavy-r.com,hog.tv,megapornx.com,milfzr.com,mypornhere.com,porn555.com,pornchimp.com,pornerbros.com,pornj.com,pornl.com,pornototale.com,porntube.com,sexu.com,sss.xxx,thisav.com,tubepornclassic.com,tuberel.com,tubev.sex,txxx.com,vidmo.org,vpornvideos.com,xozilla.com,yourdailypornstars.com		script,xmlhttprequest		
+^https?:\/\/.*\/[a-z0-9A-Z_]{2,15}\.(php|jx|jsx|1ph|jsf|jz|jsm|j$)	3movs.com,4kporn.xxx,4tube.com,alotporn.com,alphaporno.com,alrincon.com,amateur8.com,anyporn.com,badjojo.com,bdsmstreak.com,bestfreetube.xxx,bigtitslust.com,bravotube.net,cockmeter.com,crazyporn.xxx,daftporn.com,ebony8.com,erome.com,exoav.com,fantasti.cc,fapality.com,fapnado.com,fetishshrine.com,freeporn8.com,gfsvideos.com,gotporn.com,hdporn24.org,hdpornmax.com,hdtube.porn,hellporno.com,hentai2w.com,hottorrent.org,hqsextube.xxx,hqtube.xxx,iceporn.com,imgderviches.work,imx.to,its.porn,katestube.com,lesbian8.com,love4porn.com,lustypuppy.com,manga18fx.com,manhwa18.cc,maturetubehere.com,megatube.xxx,milffox.com,momxxxfun.com,openloadporn.co,orsm.net,pervclips.com,porn-plus.com,porndr.com,pornicom.com,pornid.xxx,pornotrack.net,pornrabbit.com,pornwatchers.com,pornwhite.com,pussy.org,redhdtube.xxx,rule34.art,rule34pornvids.com,runporn.com,sexvid.porn,sexvid.pro,sexvid.xxx,sexytorrents.info,shameless.com,sleazyneasy.com,sortporn.com,stepmom.one,stileproject.com,str8ongay.com,tnaflix.com,urgayporn.com,vikiporn.com,wankoz.com,xbabe.com,xcafe.com,xxx-torrent.net,xxxdessert.com,xxxextreme.org,xxxonxxx.com,yourlust.com,youx.xxx,zbporn.com,zbporn.tv		script,subdocument		
+^https:\/\/cdn\.jsdelivr\.net\/npm\/[-a-z_]{4,22}@latest\/dist\/script\.min\.js$			script		3
+^https?:\/\/fdts\.ebay-kleinanzeigen\.de\/[a-z0-9]{13,18}\.js\?	kleinanzeigen.de		script		
+^https?:\/\/pov\.spectrum\.net\/[a-zA-Z0-9]{14,}\.js	spectrum.net		script		
+^https?:\/\/tjmaxx\.tjx\.com\/libraries\/[a-z0-9]{20,}	tjx.com		script,xmlhttprequest		
+^https?:\/\/tmx\.(td|tdbank)\.com\/[a-z0-9]{14,18}\.js.*	mbna.ca,td.com,tdbank.com		script		
+^https?:\/\/www\.ebay-kleinanzeigen\.de\/[a-z0-9]{8}\-[0-9a-f]{4}\-	kleinanzeigen.de		script		
+^https?:\/\/www\.kroger\.com\/content\/{20,}	kroger.com		script,xmlhttprequest		
+(?:com|net)\/[a-z-]{3,10}\.html$	imgadult.com,imgtaxi.com,imgwallet.com		subdocument		1
+(?:com|net)\/[0-9a-f]{12}\.js$	imgadult.com,imgtaxi.com,imgwallet.com		script		1
+\/uploads\/2025/\d{2}\/[0-9a-z]{6,12}\.jpg$	igg-games.co,igg-games.com,pcgamestorrents.com,pcgamestorrents.org		image		1
+\.com\/[_0-9a-zA-Z]+\.jpg$	hottystop.com		image		1
+\/[a-z0-9]{12}\/[a-zA-Z0-9\/\+\-]{97,106}$			script		1
+^https?:\/\/(?!assets|script|static)(?:[0-9a-z]{10,13}|[0-9a-z]{6})\.[0-9A-Za-z.\-_]+\/(?=[0-9a-z+\/\-]*[A-Z])[0-9A-Za-z+\/\-]{80,106}$			script		1
+^https:\/\/cdn\.jsdelivr\.net\/npm\/[-a-z_]{4,22}@latest\/dist\/script\.min\.js$			script		3
+\.com\/[-_0-9a-zA-Z]{4,}\/[-\/_0-9a-zA-Z]{25,}$	gu-global.com,uniqlo.com		script		1
+^https:\/\/[0-9a-z]{7,25}\.com\/v2(?:\/0\/)?(?=[-_0-9a-z]{0,84}[A-Z])(?=[-_a-zA-Z]{0,84}[0-9])[-_0-9a-zA-Z]{54,85}(#\?v=[0-9a-f]{32})?$			script,xmlhttprequest		3
+^https:\/\/[0-9a-z]{7,25}\.net\/(?:assets|build|bundles|chunks|dist|files|j|public|scripts|static)?\/?(?:js\/)?[0-9_a-z]{6,16}\/?[0-9_a-z]{5,120}(?:[-.](?:app|bundle|ma?in|module|prod|index|v\d|vendor))?(?:\.js)?(?:\?r=\d)?$/$script,3p,match-case,header=via:/, 1\.1 google$					
+^https:\/\/[0-9a-z]{7,25}\.net\/(?:assets|build|bundles|chunks|dist|files|j|public|scripts|static)?\/?(?:js\/)?[0-9_a-z]{6,16}\/?[0-9_a-z]{5,120}(?:[-.](?:app|bundle|ma?in|module|prod|index|v\d|vendor))?(?:\.js)?(?:\?r=\d)?$/$script,3p,match-case,header=etag:/^W\/"[0-9a-f]{64}"$					
+^https:\/\/kick\.com\/[0-9A-z]{16}\/[0-9A-z]{16}\?apiKey=	kick.com		script		1
+^https?:\/\/(?:www\.anrdoezrs\.net|cj\.dotomi\.com)\/links(?:-t)?\/\d+\/sid\/[^\/]+\/http/$doc,to=cj.dotomi.com|www.anrdoezrs.net,urlskip=/\/sid\/[^\/]+\/(http[^?]+)					
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/[A-Z0-9]{6}\/$			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/[a-z0-9]{4}\/$			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/[a-z0-9]{4,9}\/\?id=$			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/[a-z0-9]{4,6}\/\?id=AW-\d+			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/[a-z0-9]{3,6}\/\?id=G(TM)?-[A-Z0-9]+			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/(?:analyticsdata|gemets|gtm[a-z]+|metrics|securegtm)\/?$			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9]\/$		leagueoflegends.com,lolesports.com,playvalorant.com,riotgames.com,valorantesports.com	script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]?[a-z0-9]?[a-z0-9]?[a-z0-9]?[a-z0-9]?\/\?id=$		leagueoflegends.com,lolesports.com,playvalorant.com,riotgames.com,valorantesports.com	script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]?[a-z0-9]?\/\?id=AW-[0-9]+			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9]?[a-z0-9]?[a-z0-9]?\/\?id=G(TM)?-[A-Z0-9]+			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/analyticsdata\/?$			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/gemets\/?$			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/gtm[a-z]+\/?$			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/metrics\/?$			script		1
+^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/securegtm\/?$			script		1
+^https:\/\/www\.primevideo\.com\/(?:detail|help|offers)[^=]*?\/ref=/$doc,to=primevideo.com,uritransform=/\/ref=[^\/?#]+/					
+^https?:\/\/chatgpt\.com\/ces\/v1\/[a-z]$	chatgpt.com,openai.com,sora.com		xmlhttprequest		
+^https:\/\/mudah\.my\/[a-zA-Z0-9]{16}\/[a-zA-Z0-9]{16}\?apiKey=	mudah.my		script		1
+\/[a-z]{8}\.js\?st=[0-9A-Z]{6,8}$			script		1
+^https:\/\/www\.vogue\.com\/[-\w]{120,}$	vogue.com		script		1
+^https:\/\/www\.[a-z0-9]{8}\.com\/i\/[A-Z0-9]{5}\/[A-Z0-9]{6}\/$			image		3
+\.googlevideo\.com\/videoplayback\?expire=(?:[02-9]\d+|1[1-68-9]\d+|17[1-7]\d+)&	www.youtube.com		xmlhttprequest		3
+^https:\/\/(?:as(?:loader)?|(?:shield)?load(?:er)?)\.([-0-9A-Za-z]+\.[-A-Za-z]{2,16})\/(?:loader\.min|script\/(?:www\.)?\1)\.js$		edu,gov	script		1
+^https:\/\/[a-z]{3,4}\.[a-z]{8,16}\.com\/loader\.min\.js$/$script,3p,match-case,header=etag:/^W\/"[0-9a-f]{32}-\d{13}"$					
+^https:\/\/d[0-9a-z]{12,13}\.cloudfront\.net\/loader\.min\.js$/$script,3p,match-case,header=etag:/^W\/"[0-9a-f]{32}"$					
+^https:\/\/loader\.[-0-9a-z]+\.[a-z][a-z][a-z]?\/loader\.min\.js$		edu,gov	script		1
+^https:\/\/loader\.[-0-9a-z]+\.[a-z][a-z][a-z]?\/script\/www\.[-0-9a-z]+\.js$		edu,gov	script		1
